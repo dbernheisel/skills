@@ -1,6 +1,6 @@
 {
   "name": "dbern-skills",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "SVG visualization, Elixir conventions, domain-driven feature design, review agents, and the /ship pipeline",
   "author": {
     "name": "David Bernheisel",
@@ -8,5 +8,5 @@
   },
   "homepage": "https://github.com/dbernheisel/skills",
   "license": "MIT",
-  "keywords": ["svg", "visualization", "animation", "elixir", "ecto", "phoenix", "liveview", "exunit", "testing", "migrations", "ddd", "domain-driven-design", "architecture", "design"]
+  "keywords": ["svg", "visualization", "animation", "elixir", "ecto", "phoenix", "liveview", "exunit", "testing", "migrations", "telemetry", "opentelemetry", "observability", "tracing", "ddd", "domain-driven-design", "architecture", "design"]
 }

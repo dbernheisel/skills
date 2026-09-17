@@ -265,6 +265,13 @@ Run `mix compile --warnings-as-errors` before declaring work complete. Warnings 
 - Use `mix help task_name` to get docs for an individual task
 - Read the docs and options fully before using tasks
 
+## Observability
+
+Read `references/telemetry.md` before adding instrumentation, metrics, or
+tracing. It covers `:telemetry` event naming, the measurements/metadata split,
+handler rules, `telemetry_metrics`, OpenTelemetry setup, span attributes, and
+propagating trace context across processes.
+
 ## Testing
 
 Read `references/testing.md` before writing or fixing any ExUnit test. It covers
