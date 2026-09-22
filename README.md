@@ -55,9 +55,7 @@ subdomains do not get a modeling session.
 | `elixir-database-architect` | Ecto schema design, migration safety, PostgreSQL |
 | `ecto-index-optimizer` | Finds missing and redundant indexes |
 | `comms-reviewer` | Turns a branch into a PR description |
-| `product-manager` | Maps a branch to Linear issues and initiatives |
 
-`product-manager` needs the Linear MCP server connected.
 
 ## Commands
 
