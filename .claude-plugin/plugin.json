@@ -1,6 +1,6 @@
 {
   "name": "dbern-skills",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "SVG visualization, Elixir conventions, domain-driven feature design, review agents, and the ship pull request skill",
   "author": {
     "name": "David Bernheisel",

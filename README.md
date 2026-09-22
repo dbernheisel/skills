@@ -66,7 +66,6 @@ evidence, title scopes and steps.
 | `elixir-reviewer` | Opinionated review against OTP and BEAM principles |
 | `elixir-database-architect` | Ecto schema design, migration safety, PostgreSQL |
 | `ecto-index-optimizer` | Finds missing and redundant indexes |
-| `comms-reviewer` | Turns a branch into a PR description |
 
 
 ## Adding a skill, agent, or command
