@@ -46,6 +46,18 @@ the patterns into Elixir.
 Includes a "when not to use this" section — CRUD screens, spikes, and generic
 subdomains do not get a modeling session.
 
+### `ship`
+
+Prepares a branch for a pull request and opens it. Two gates: quality (format,
+compile, test, credo, parallel reviews, simplification) and evidence — every pull
+request must show a run from end to end, with before/after screenshots for a
+frontend change, an iex transcript for a backend change, and a safe-migration
+review for a migration. Missing evidence stops the pull request; it is not
+written up as a gap in the body.
+
+A repository can extend it with a local `ship-*` skill that adds its own classes,
+evidence, title scopes and steps.
+
 ## Agents
 
 | Agent | Does |
@@ -56,15 +68,6 @@ subdomains do not get a modeling session.
 | `ecto-index-optimizer` | Finds missing and redundant indexes |
 | `comms-reviewer` | Turns a branch into a PR description |
 
-
-## Commands
-
-### `/ship`
-
-Full pre-merge pipeline for the current branch: format, compile, test, credo, then
-parallel reviews (the agents above plus `code-review` and `frontend-design`),
-simplification, and finally comms. Expects a Mix project with `main` as the base
-branch.
 
 ## Adding a skill, agent, or command
 

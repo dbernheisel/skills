@@ -1,7 +1,7 @@
 {
   "name": "dbern-skills",
-  "version": "1.7.0",
-  "description": "SVG visualization, Elixir conventions, domain-driven feature design, review agents, and the /ship pipeline",
+  "version": "1.8.0",
+  "description": "SVG visualization, Elixir conventions, domain-driven feature design, review agents, and the ship pull request skill",
   "author": {
     "name": "David Bernheisel",
     "url": "https://github.com/dbernheisel"
