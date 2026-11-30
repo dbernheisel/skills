@@ -1,5 +1,5 @@
 ---
-name: ship
+name: shipit
 description: |
   Prepare a branch for a pull request, then open the pull request. This skill runs the
   quality steps (format, compile, test, parallel reviewers, simplifier). Then it applies
@@ -11,7 +11,7 @@ description: |
 compatibility: gh CLI, a repository with mix.exs (the Elixir steps are optional elsewhere)
 metadata:
   author: dbern
-  version: "2.0"
+  version: "2.1"
 ---
 
 # Ship a branch

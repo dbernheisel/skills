@@ -15,8 +15,8 @@ description: |
   references/testing.md only for ExUnit tests, references/ecto-conventions.md
   only for schemas, changesets or queries, references/migrations.md only for
   migrations, references/telemetry.md only for instrumentation, metrics or
-  tracing, and references/phoenix-conventions.md only for routers, LiveViews
-  or HEEx.
+  tracing, and references/phoenix-conventions.md only for routers, LiveViews,
+  HEEx, JS hooks or CSS.
 ---
 
 # Which conventions to read
@@ -32,7 +32,8 @@ web layer do not need the Ecto or Phoenix references.
 | Ecto migrations | `references/ecto-conventions.md` + `references/migrations.md` |
 | Backfilling or bulk-changing row data | `references/migrations.md` — "Data migrations" |
 | `:telemetry` events, metrics, OpenTelemetry tracing | `references/telemetry.md` |
-| Routers, controllers, LiveViews, HEEx | `references/phoenix-conventions.md` |
+| Routers, controllers, LiveViews, HEEx, JS hooks, CSS | `references/phoenix-conventions.md` |
+| LiveView tests | `references/phoenix-conventions.md` + `references/testing.md` |
 | ExUnit tests | `references/testing.md` |
 
 

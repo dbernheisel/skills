@@ -183,6 +183,11 @@ test wrote, but it means `tmp/` accumulates and is not a substitute for
   order and failures surface as test failures instead of leaks.
 - `on_exit/1` for anything not supervised (detaching handlers, deleting files).
 - Never assert on `Process.alive?/1` as a guard before acting on a pid.
+- To wait for a process to finish, monitor it and assert on the DOWN message:
+  `ref = Process.monitor(pid)`, then
+  `assert_receive {:DOWN, ^ref, :process, ^pid, :normal}`.
+- To synchronize before the next call, use `_ = :sys.get_state(pid)` so the
+  process has handled prior messages.
 
 ## Assertions
 
