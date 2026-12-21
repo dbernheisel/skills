@@ -39,4 +39,4 @@ web layer do not need the Ecto or Phoenix references.
 
 **ALWAYS look up documentation before writing any implementation.** The Elixir standard library, OTP, and project dependencies already solve many problems — your job is to find the right function, not rewrite it.
 
-**Tidewave MCP is your primary documentation tool.** If Tidewave is not available, STOP and ask the user to start it before proceeding. You cannot write good Elixir without access to docs.
+**MCP is your primary documentation tool.** If the application uses MCP, then use its runtime MCP tools to get docs, source locations, and introspection tools. Relevant MCPs are phantom_mcp and tidewave.
