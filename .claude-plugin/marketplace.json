@@ -10,7 +10,7 @@
     {
       "name": "dbern-skills",
       "source": "./",
-      "description": "Elixir conventions, domain-driven feature design, review agents, and the /ship pipeline",
+      "description": "Elixir conventions, domain-driven feature design, review agents, and the /shipit pipeline",
       "category": "skills",
       "keywords": ["elixir", "ecto", "phoenix", "liveview", "exunit", "testing", "migrations", "ddd", "domain-driven-design", "architecture", "design"]
     }

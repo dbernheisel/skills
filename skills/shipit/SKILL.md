@@ -7,7 +7,7 @@ description: |
   before-and-after screenshots for a frontend change, an iex transcript for a backend
   change, and a safe-migration review for a migration. A repository can add its own rules
   in a local `ship-*` skill. Use this skill when the user says "open a PR", "ship this",
-  "this branch is ready", "PR this up", "/ship", or is about to run `gh pr create`.
+  "this branch is ready", "PR this up", "/shipit", or is about to run `gh pr create`.
 compatibility: gh CLI, a repository with mix.exs (the Elixir steps are optional elsewhere)
 metadata:
   author: dbern
@@ -70,6 +70,10 @@ these commands in sequence.
 
 - `mix format`
 - `mix compile --warnings-as-errors`
+
+Then run these commands at the same time. Do not run two `mix test` commands at the same
+time in one worktree.
+
 - `mix test`, or the test alias of the project
 - `mix credo`, but only if `:credo` is a dependency
 

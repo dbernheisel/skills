@@ -46,7 +46,7 @@ the patterns into Elixir.
 Includes a "when not to use this" section — CRUD screens, spikes, and generic
 subdomains do not get a modeling session.
 
-### `ship`
+### `shipit`
 
 Prepares a branch for a pull request and opens it. Two gates: quality (format,
 compile, test, credo, parallel reviews, simplification) and evidence — every pull
